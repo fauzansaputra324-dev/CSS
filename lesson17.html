@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <body>
+    <div class="video-grid">
+
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img src="messi.jpg" class="thumbnail">
+            </div>
+
+            <div class="video-info-grid">
+                <div class="channel-picture">
+                    <img src="messi.jpg" class="profile-picture">
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">Beautiful move by GOAT</p>
+                    <p class="video-author">Lionel Messi</p>
+                    <p class="video-stats">10.4M views · 6 months ago</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img src="neymar.jpg" class="thumbnail">
+            </div>
+
+            <div class="video-info-grid">
+                <div class="channel-picture">
+                    <img src="neymar.jpg" class="profile-picture">
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">Neymar skills compilation</p>
+                    <p class="video-author">Neymar Jr</p>
+                    <p class="video-stats">8.2M views · 1 year ago</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <div class="thumbnail-row">
+                <img src="ronaldo.webp" class="thumbnail">
+            </div>
+
+            <div class="video-info-grid">
+                <div class="channel-picture">
+                    <img src="ronaldo.webp" class="profile-picture">
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">Ronaldo training motivation</p>
+                    <p class="video-author">Cristiano Ronaldo</p>
+                    <p class="video-stats">15M views · 2 months ago</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <style>
+        .video-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            column-gap: 16px;
+            row-gap: 40px;
+        }
+
+        .thumbnail{
+            width: 100%;
+            display: block;
+        }
+
+        .thumbnail-row{
+            margin-bottom: 12px;
+        }
+
+        .video-info-grid{
+            display: grid;
+            grid-template-columns: 50px 1fr;
+        }
+
+        .profile-picture{
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .video-title{
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 20px;
+        }
+
+        .video-author,
+        .video-stats{
+            margin-top: 0;
+            margin-bottom: 4px;
+            font-size: 12px;
+            color: rgb(96, 96, 96);
+        }
+
+        @media (min-width: 1000px){
+            .video-title{
+                font-size: 16px;
+                line-height: 24px;
+            }
+
+            .video-author,
+            .video-stats{
+                font-size: 14px;
+            }
+        }
+    </style>
+</body>
+</html>
