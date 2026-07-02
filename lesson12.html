@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <div class="flexbox-satu">
+        <div class="biru flex-a">200px</div>
+        <div class="pink flex-b">75px</div>
+    </div>
+    <br><hr><br>
+    <div class="flexbox-satu">
+        <div class="item1 biru">item1</div>
+        <div class="item2 pink">item2</div>
+        <div class="item3 biru">item3</div>
+    </div>
+    <br><hr><br>
+    <div class="flexbox-tiga">
+        <div class="pink">item1</div>
+        <div class="pink">item2</div>
+        <div class="pink">item3</div>
+        <div class="pink">item4</div>
+    </div>
+    <br><hr><br>
+    <div class="flexbox-empat">
+        <div class="pink">item1</div>
+        <div class="pink">item2</div>
+    </div>
+    <br><hr><br>
+    <div class="container-notif">
+        <div class="flexbox">
+            <div>Home</div>
+            <div class="notifications">14</div>
+        </div>
+        <div class="flexbox">
+            <div>Notification</div>
+            <div class="notifications">3</div>
+        </div>
+        <div class="flexbox">
+            <div>Messages</div>
+            <div class="notifications">5</div>
+        </div>
+    </div>
+    <br><hr><br>
+<div class="row">
+    <div class="container">
+        <div class="kiri">
+             <img src="neymar.jpg" alt="neymar" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Neymar</p>
+                <p class="pekerjaan">soccer player</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+</div>
+<div class="row">
+    <div class="container">
+        <div class="kiri">
+             <img src="messi.jpg" alt="messi" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Messi</p>
+                <p class="pekerjaan">G.O.A.T</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+</div>
+<div class="row">
+    <div class="container">
+        <div class="kiri">
+             <img src="ronaldo.webp" alt="ronaldo" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Ronaldo</p>
+                <p class="pekerjaan">soccer player</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+</div>
+<br><hr><br>
+<div class="header">
+    <p class="Home">Home</p>
+    <input type="text" placeholder="Search" class="search">
+    <button class="btn-download">Download</button>
+</div>
+    <style>
+        .flexbox-satu{
+            display: flex;
+            flex-direction: row;
+        }
+        .pink{
+            background-color: lightpink;
+        }
+        .biru{
+            background-color: lightblue;
+        }
+        .flex-a{
+            width: 200px;
+        }
+        .flex-b{
+            width: 75px;
+        }
+        .item1{
+            width: 50px;
+        }
+        .item2{
+            flex: 1;
+        }
+        .item3{
+            width: 75px;
+        }
+        .flexbox-tiga{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .flexbox-empat{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            border: 1px solid black;
+            align-items: center;
+            height: 50px;
+        }
+        .container-notif{
+            border: 1px solid gray;
+            border-radius: 6px;
+            width: 300px;
+            font-family: arial;
+        }
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 12px;
+        }
+        .notifications{
+            color: white;
+            background-color: rgb(49, 109, 245);
+            font-weight: bold;
+            padding: 3px 10px;
+            font-size: 14px;
+            border-radius: 20px;
+        }
+        .neymar-profil{
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            width: 450px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .info{
+            display: flex;
+            flex-direction: column;
+        }
+        .kiri{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .info p{
+            margin: 0;
+        }
+        .nama{
+            font-family: arial;
+            font-weight: bold;
+            font-size: medium;
+        }
+        .pekerjaan, .status{
+            color: rgba(148, 147, 147);
+            font-size: 16px;
+            font-family: arial;
+        }
+        .follow{
+            border: none;
+            background-color: #4780E7;
+            color: white;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .row{
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        .header{
+            background-color: rgb(120, 82, 178);
+            justify-content: space-between;
+            display: flex;
+            padding-left: 15px;
+            padding-right: 15px;
+            color: white;
+            flex-direction: row;
+            align-items: center;
+            font-family: arial;
+        }
+        .Home{
+            font-weight: bold;
+        }
+        .search{
+            width: 500px;
+            border: none;
+            margin-top: 12px;
+            margin-bottom: 12px;
+            height: 30px;
+            border-radius: 15px;
+            padding-left: 20px;
+        }
+        .btn-download{
+            border: 1px solid white;
+            background-color: rgb(120, 82, 178);
+            font-size: 15px;
+            border-radius: 2px;
+            padding: 8px 15px;
+        }
+    </style>
+</body>
+</html>

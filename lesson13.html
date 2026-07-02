@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <div class="flexbox">
+        <div class="column1">
+            <div class="item1">item1</div>
+        </div>
+        <div class="column2"></div>
+    </div>
+    <br><hr><br>
+    <div class="flexbox2">
+        <div class="kolom1"></div>
+        <div class="kolom2">
+            <div>row1</div>
+            <div class="row2">
+                <div class="row2-kotak">row2</div>
+                <div class="row2-kotak">row2</div>
+            </div>
+        </div>
+    </div>
+    <br><hr><br>
+    <div class="container">
+        <p class="inbox">ALL INBOXES</p>
+        <div class="kiri">
+            <img src="neymar.jpg" alt="neymar" class="picture">
+            <div class="info">
+                <div class="pisahan">
+                    <p class="nama">Chewy Promotions</p>
+                    <p class="jam">4:58 PM</p>
+                </div>
+                <p class="julukan">Biggest sales of the year</p>
+                <p class="message">Hey there! Were writing to tell you about our...</p>
+            </div>
+        </div>
+    </div>
+    <br><hr><br>
+    <div class="container">
+        <p class="inbox">ALL INBOXES</p>
+        <div class="kiri">
+            <img src="neymar.jpg" alt="neymar" class="picture">
+            <div class="info">
+                <div class="pisahan">
+                    <p class="nama">Chewy Promotions</p>
+                    <p class="jam">4:58 PM</p>
+                </div>
+                <p class="julukan">Biggest sales of the year</p>
+                <p class="message">Hey there! Were writing to tell you about our...</p>
+            </div>
+        </div>
+        <div class="kiri">
+            <img src="messi.jpg" alt="messi" class="picture">
+            <div class="info">
+                <div class="pisahan">
+                    <p class="nama">Chewy Promotions</p>
+                    <p class="jam">4:58 PM</p>
+                </div>
+                <p class="julukan">Biggest sales of the year</p>
+                <p class="message">Hey there! Were writing to tell you about our...</p>
+            </div>
+        </div>
+        <div class="kiri">
+            <img src="neymar.jpg" alt="neymar" class="picture">
+            <div class="info">
+                <div class="pisahan">
+                    <p class="nama">Chewy Promotions</p>
+                    <p class="jam">4:58 PM</p>
+                </div>
+                <p class="julukan">Biggest sales of the year</p>
+                <p class="message">Hey there! Were writing to tell you about our...</p>
+            </div>
+        </div>
+    </div>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            border: none;
+            box-shadow: 0 0 8px rgba(0,0,0,0.25);
+            width: 400px;   
+            border-radius: 6px; 
+            padding: 10px 15px;
+            margin: 2;
+            margin-top: 20px;
+            margin-left: 20px;
+
+        }
+        .container p{
+            margin: 0;
+        }
+        .inbox{
+            margin-bottom: 15px;
+            color: gray;
+            font-family: Arial;
+            font-size: 14px;
+        }
+        .kiri{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 15px;
+        }
+        .picture{
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .info{
+            display: flex;
+            flex-direction: column;  
+            flex: 1;        
+        }
+        .pisahan{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            font-weight: bold;
+            font-family: arial;
+        }
+        .jam{
+            color: gray;
+            font-size: 15px;
+        }
+        .julukan{
+            font-weight: bold;
+            font-family: arial;
+        }
+        .message{
+            color: gray;
+            font-family: arial;
+            font-size: 14px;
+        }
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            height: 50px;
+        }
+        .column1{
+            background-color: lightpink;
+            width: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+        }
+        .item1{
+            background-color: black;
+            color: white;
+        }
+        .column2{
+            background-color: lightblue;
+            width: 200px;
+        }
+        .flexbox2{
+            display: flex;
+            flex-direction: row;
+            height: 50px;
+        }
+        .kolom1{
+            background-color: lightpink;
+            width: 100px;
+        }
+        .kolom2{
+            background-color: lightblue;
+            width: 200px;
+        }
+        .row2{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .row2-kotak{
+            background-color: black;
+            color: white;
+        }       
+
+    </style>    
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <div class="grid-satu">
+        <div class="pink">200px</div>
+        <div class="merah">75px</div>
+    </div>
+    <br><hr><br>
+    <div class="grid-dua">
+        <div class="biru">col1</div>
+        <div class="pink">col2</div>
+        <div class="biru">col3</div>
+    </div>
+    <br><hr><br>
+    <div class="grid-tiga">
+        <div class="pink">col1</div>
+        <div class="pink">col2</div>
+        <div class="pink">col3</div>
+        <div class="pink">col4</div>
+        <div class="pink">col1</div>
+        <div class="pink">col2</div>
+        <div class="pink">col3</div>
+        <div class="pink">col4</div>
+    </div>
+    <br><hr><br>
+    <div class="grid">
+        <div class="card">
+            <div class="player-kotak">
+                <img src="messi.jpg" alt="messi" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Messi</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">3 mutual friends</p>
+                             </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="player-kotak">
+                <img src="neymar.jpg" alt="neymar" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Neymar jr.</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">2 mutual friends</p>
+                             </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div> 
+        <div class="card">
+            <div class="player-kotak">
+                <img src="ronaldo.webp" alt="ronaldo" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Ronaldo</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">4 mutual friends</p>
+                            </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div>  
+    </div>
+    <style>
+        .grid-satu{
+            display: grid;
+            grid-template-columns: 200px 75px;
+        }
+        .biru{
+            background-color: lightblue;
+        }
+        .pink{
+            background-color: lightpink;
+        }
+        .grid-dua{
+            display: grid;
+            grid-template-columns: 50px 1fr 75px;
+        }
+        .grid-tiga{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 10px 20px;
+        }
+        .card {
+            width: 200px;
+         }
+        .player-kotak{
+            border: none;
+            padding: 1px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.50);
+            width: 180px;
+        }
+        .image{
+            width: 180px;
+            height: 200px;
+            object-fit: cover;
+        }
+        .teks-nama{
+            margin: 10px;
+        }
+        .nama-teks{
+            margin-top: 5px;
+            font-size: large;
+            font-weight: bold;
+            font-family: arial;
+            margin-bottom: 1px;  
+        }
+        .mutual-container{
+            display: flex;
+            align-items: center;
+        }
+        .mutual-container p{
+            margin-left: 8px;
+        }
+        .mutual{
+            margin-bottom: 10px;
+            color: rgba(148, 147, 147);
+            font-family: arial;
+        }
+        .ramos{
+            border-radius: 50%;
+            width: 30px;
+            object-fit: cover;
+            height: 30px;
+        }
+        .btn-add{
+            border: none;
+            border-radius: 5px;
+            background-color: #4780E7;
+            padding: 10px;
+            width: 100px;
+            color: white;
+            cursor: pointer;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 200px 200px 200px;
+            column-gap: 20px;
+        }
+    </style>
+</body>
+</html>

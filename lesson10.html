@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <div class="container">
+        <div class="kiri">
+             <img src="neymar.jpg" alt="neymar" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Neymar</p>
+                <p class="pekerjaan">soccer player</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+    <br><hr><br>
+    <div class="container">
+        <div class="kiri">
+             <img src="neymar.jpg" alt="neymar" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Neymar</p>
+                <p class="pekerjaan">soccer player</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+    <div class="container">
+        <div class="kiri">
+             <img src="messi.jpg" alt="messi" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Messi</p>
+                <p class="pekerjaan">G.O.A.T</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+    <div class="container">
+        <div class="kiri">
+             <img src="ronaldo.webp" alt="ronaldo" class="neymar-profil">
+            <div class="info">
+                <p class="nama">Ronaldo</p>
+                <p class="pekerjaan">soccer player</p>
+                <p class="status">Popular</p>
+            </div>
+        </div>
+        <button class="follow">Follow</button>
+    </div>
+    <br><hr><br>
+    
+    <div class="youtube">
+        <img src="messi.jpg" alt="messi" class="tumbnail">
+            <div class="info-vidio">
+                <p class="judul">
+                    Bagaimana cara menjadi messi di tahun 2026
+                </p>
+                <p class="nama-channel">
+                    Messi
+                </p>
+                <p class="ket">
+                    10M views · 2 hours ago
+                </p>
+            </div>
+    </div>
+    <br>
+    <div class="youtube">
+        <img src="neymar.jpg" alt="neymar" class="tumbnail">
+            <div class="info-vidio">
+                <p class="judul">
+                    Bagaimana cara mempunyai skill seperti Neymar di tahun 2026
+                </p>
+                <p class="nama-channel">
+                    Neymar
+                </p>
+                <p class="ket">
+                    5M views · 10 hours ago
+                </p>
+            </div>
+    </div>
+    <br>
+        <div class="youtube">
+        <img src="ronaldo.webp" alt="neymar" class="tumbnail">
+            <div class="info-vidio">
+                <p class="judul">
+                    Bagaimana cara menjadi Ronaldo di tahun 2026
+                </p>
+                <p class="nama-channel">
+                    Ronaldo
+                </p>
+                <p class="ket">
+                    2M views · 3 years ago
+                </p>
+            </div>
+    </div>
+    <br><hr><br>
+    <div class="container">
+        <div class="card">
+            <div class="player-kotak">
+                <img src="messi.jpg" alt="messi" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Messi</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">3 mutual friends</p>
+                             </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="player-kotak">
+                <img src="neymar.jpg" alt="neymar" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Neymar jr.</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">2 mutual friends</p>
+                             </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div> 
+        <div class="card">
+            <div class="player-kotak">
+                <img src="ronaldo.webp" alt="ronaldo" class="image">
+                    <div class="teks-nama">
+                        <p class="nama-teks">Ronaldo</p>
+                            <div class="mutual-container">
+                                <img src="ramos.jpg" alt="ramos" class="ramos">
+                                <p class="mutual">4 mutual friends</p>
+                            </div>
+                        <button class="btn-add">Add Friend</button>
+                    </div>
+            </div>
+        </div>  
+    </div>
+
+    <style>
+        .neymar-profil{
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            width: 450px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .info{
+            display: flex;
+            flex-direction: column;
+        }
+        .kiri{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .info p{
+            margin: 0;
+        }
+        .nama{
+            font-family: arial;
+            font-weight: bold;
+            font-size: medium;
+        }
+        .pekerjaan, .status{
+            color: rgba(148, 147, 147);
+            font-size: 16px;
+            font-family: arial;
+        }
+
+        .follow{
+            border: none;
+            background-color: #4780E7;
+            color: white;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .youtube{
+            display: flex;
+            width: 500px;
+        }
+        .tumbnail{
+            width: 200px;
+            margin-right: 12px;
+        }
+        .info-vidio{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .info-vidio p{
+            margin: 0;
+        }
+        .judul{
+            font-family: arial;
+            font-weight: bold;
+            font-size: large;
+        }
+        .nama-channel,
+        .ket{
+            color: rgba(148, 147, 147);;
+            font-size: 16px;
+            font-family: Arial;
+        }
+         .card {
+            width: 200px;
+         }
+        .player-kotak{
+            border: none;
+            padding: 1px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.50);
+            width: 180px;
+        }
+        .image{
+            width: 180px;
+            height: 200px;
+            object-fit: cover;
+        }
+        .teks-nama{
+            margin: 10px;
+        }
+        .nama-teks{
+            margin-top: 5px;
+            font-size: large;
+            font-weight: bold;
+            font-family: arial;
+            margin-bottom: 1px;  
+        }
+        .mutual-container{
+            display: flex;
+            align-items: center;
+        }
+        .mutual-container p{
+            margin-left: 8px;
+        }
+        .mutual{
+            margin-bottom: 10px;
+            color: rgba(148, 147, 147);
+            font-family: arial;
+        }
+        .ramos{
+            border-radius: 50%;
+            width: 30px;
+            object-fit: cover;
+            height: 30px;
+        }
+        .btn-add{
+            border: none;
+            border-radius: 5px;
+            background-color: #4780E7;
+            padding: 10px;
+            width: 100px;
+            color: white;
+            cursor: pointer;
+        }
+
+    </style>
+</body>
+</html>

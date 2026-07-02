@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fauzan</title>
+</head>
+<body>
+    <div class="kotak"></div>
+    <br><br>
+    <div class="bulat"></div>
+    <br><br>
+    <div class="satisfied">
+        <p>Satisfied with our service?</p>
+        <button>yes</button>
+        <button>no</button>        
+    </div>
+    <br><br>
+    <div class="yutup">
+        <p class="instal">Instal Youtube Music</p>
+        <p class="add">Add Youtube Music to your dekstop for quick and easy access</p>
+    </div>
+    <br><br>
+    <div class="border">
+        <img src="neymar.jpg" alt="neymar" class="neymar">
+
+        <input type="text" placeholder="What's Happening?" class="teks">
+
+        <button class="button">Tweet</button>
+    </div>
+    <br><br>
+    <div class="player-kotak">
+        <img src="neymar.jpg" alt="neymar" class="image">
+        <div class="teks-nama">
+        <p class="nama-teks">Neymar</p>
+        <p class="mutual">2 mutual friends</p>
+        <button class="btn-add">Add Friend</button>
+        </div>
+    </div>
+    <br><br>
+    <div class="container">
+        <div class="card">
+            <div class="player-kotak">
+            <img src="neymar.jpg" alt="neymar" class="image">
+            <div class="teks-nama">
+            <p class="nama-teks">Neymar</p>
+            <p class="mutual">2 mutual friends</p>
+            <button class="btn-add">Add Friend</button>
+            </div>
+        </div>
+    </div>
+
+        <div class="card">
+            <div class="player-kotak">
+            <img src="messi.jpg" alt="messi" class="image">
+            <div class="teks-nama">
+            <p class="nama-teks">Messi</p>
+            <p class="mutual">3 mutual friends</p>
+            <button class="btn-add">Add Friend</button>
+            </div>
+        </div>
+        </div>
+
+        <div class="card">
+            <div class="player-kotak">
+            <img src="ronaldo.webp" alt="ronaldo" class="image">
+            <div class="teks-nama">
+            <p class="nama-teks">Ronaldo</p>
+            <div class="mutual-container">
+            <img src="ramos.jpg" alt="ramos" class="ramos">
+            <p class="mutual">4 mutual friends</p>
+            </div>
+            
+            <button class="btn-add">Add Friend</button>
+            </div>
+        </div>
+        </div> 
+    </div>
+    <br><br>
+    <div style="text-align: center;">
+        <img src="google.png" alt="google" class="google">
+        <br>
+        <input class="search" type="text" placeholder="Search Google or type a URL">
+        <br><br>
+        <button class="google-btn">Google Search</button>
+        <button class="google-btn">I'm Feeling Lucky</button>
+
+    </div>
+    
+
+    <style>
+     .container {
+        display: flex;
+        gap: 20px;
+        }
+
+        .card {
+            width: 200px;
+        }
+        .kotak{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            border: 2px solid black;
+        }
+        .bulat{
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            border: 2px solid black;
+            border-radius: 50%;
+        }
+        .satisfied{
+            border: 1px solid gray;
+            width: 280px;
+            padding: 10px;
+        }
+        .yutup{
+            border: 1px solid black;
+            width: 300px;
+            padding: 5px;
+            background-color: rgb(30, 30, 30);
+        }
+        .instal{
+            font-size: large;
+            margin-top: 10px;
+            color: white;
+            font-family: arial;
+            font-weight: bolder;
+        }
+        .add{
+            color: rgb(148, 147, 147);
+            font-family: arial;
+            font-size: small;
+
+        }
+        .neymar{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            vertical-align: middle;
+            object-fit: cover;
+        }
+        .teks{
+            font-size: medium;
+            vertical-align: middle;
+            border: none;
+            margin-left: 5px;
+        }
+        .button{
+            border: none;
+            background-color: rgb(29,155,240);
+            color: white;
+            padding: 6px;
+            border-radius: 20px;
+            width: 60px;
+            font-weight: bold;
+            cursor: pointer;
+            vertical-align: middle;
+            margin-left: 70px;
+        }
+        .border{
+            border: none;
+            padding: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.25);
+            border-radius: 5px;
+            width: 400px;
+        }
+        .image{
+            width: 180px;
+            height: 200px;
+            object-fit: cover;
+        }
+        .nama-teks{
+            margin-top: 5px;
+            font-size: large;
+            font-weight: bold;
+            font-family: arial;
+            margin-bottom: 1px;  
+        }
+        .mutual{
+            margin-bottom: 10px;
+            color: rgba(148, 147, 147);
+            font-family: arial;
+        }
+        .btn-add{
+            border: none;
+            border-radius: 5px;
+            background-color: #4780E7;
+            padding: 10px;
+            width: 100px;
+            color: white;
+            cursor: pointer;
+        }
+        .player-kotak{
+            border: none;
+            padding: 1px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.50);
+            width: 180px;
+        }
+        .teks-nama{
+            margin: 10px;
+        }
+        .google{
+            width: 200px;
+            align-items: center;
+        }
+        .search{
+            width: 500px;
+            padding: 12px;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.25);   
+            margin-bottom: 10px;
+        }
+        .google-btn{
+            padding: 10px;
+            width: 150px;
+            border: none;
+            color: black;
+        }
+        .ramos{
+            border-radius: 50%;
+            width: 30px;
+            object-fit: cover;
+            height: 30px;
+        }
+        .mutual-container{
+            display: flex;
+            align-items: center;
+        }
+        .mutual-container p{
+            margin-left: 8px;
+        }
+    </style>
+</body>
+</html>
